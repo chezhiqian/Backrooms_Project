@@ -1,3 +1,0 @@
-﻿  main.cpp
-C:\Users\che\Desktop\Mybackrooms\Backrooms\main.cpp(291,28): warning C4244: “初始化”: 从“double”转换到“float”，可能丢失数据
-  Backrooms.vcxproj -> C:\Users\che\Desktop\Mybackrooms\Backrooms\x64\Debug\Backrooms.exe
